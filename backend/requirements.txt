@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+duckdb
+pandas
+openpyxl
+python-multipart
+matplotlib
+slowapi
+passlib[bcrypt]
+python-jose[cryptography]
+pytest
+httpx
+pydantic-settings
+email-validator
+google-genai
